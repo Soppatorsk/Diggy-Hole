@@ -5,9 +5,9 @@ Diggy Hole is a clicker style game written in C# using Unity.
 
 * Programming and Audio: Simon Karlsson
 
-[App on Play Store](https://play.google.com/store/apps/details?id=com.GoobyGibbers.DiggyHoleIdleTapMiner)
+~~[App on Play Store](https://play.google.com/store/apps/details?id=com.GoobyGibbers.DiggyHoleIdleTapMiner)~~ (no longer available)
 
-[Web demo](https://torsk.net/games/diggyhole)
+[Web demo](https://mumrik.xyz/games/diggyhole)
 
 ![Diggy Hole screenshot](https://torsk.net/games/diggyhole/preview.jpg "Diggy Hole preview")
 
