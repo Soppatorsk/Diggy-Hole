@@ -9,6 +9,6 @@ Diggy Hole is a clicker style game written in C# using Unity.
 
 [Web demo](https://mumrik.xyz/games/diggyhole)
 
-![Diggy Hole screenshot](https://torsk.net/games/diggyhole/preview.jpg "Diggy Hole preview")
+![Diggy Hole screenshot](https://mumrik.xyz/games/diggyhole/preview.png "Diggy Hole preview")
 
 
